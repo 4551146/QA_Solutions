@@ -1,0 +1,81 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1756943940948,657,1. Home,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-1,,true,,4757,116,2,2,null,0,994,312
+1756943941941,657,GET /,200,OK,M7 Actividad 3 QA Solutions 1-1,text,true,,4757,116,2,2,https://blazedemo.com/,656,0,312
+1756943941938,672,1. Home,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-2,,true,,4757,116,3,3,null,0,569,158
+1756943942507,672,GET /,200,OK,M7 Actividad 3 QA Solutions 1-2,text,true,,4757,116,3,3,https://blazedemo.com/,671,0,158
+1756943942601,377,2. Buscar Vuelo,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-1,,true,,7357,243,4,4,null,0,986,0
+1756943943552,377,POST /reserve.php,200,OK,M7 Actividad 3 QA Solutions 1-1,text,true,,7357,243,3,3,https://blazedemo.com/reserve.php,372,0,0
+1756943942935,506,1. Home,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-3,,true,,4757,116,4,4,null,0,537,158
+1756943943471,506,GET /,200,OK,M7 Actividad 3 QA Solutions 1-3,text,true,,4757,116,4,4,https://blazedemo.com/,505,0,158
+1756943943179,306,2. Buscar Vuelo,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-2,,true,,7357,243,4,4,null,0,903,0
+1756943944078,306,POST /reserve.php,200,OK,M7 Actividad 3 QA Solutions 1-2,text,true,,7357,243,4,4,https://blazedemo.com/reserve.php,303,0,0
+1756943943936,420,1. Home,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-4,,true,,4757,116,5,5,null,0,818,163
+1756943944753,420,GET /,200,OK,M7 Actividad 3 QA Solutions 1-4,text,true,,4757,116,5,5,https://blazedemo.com/,419,0,163
+1756943943964,404,3. Seleccionar Vuelo,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-1,,true,,6715,290,5,5,null,0,979,0
+1756943944943,404,POST /purchase.php,200,OK,M7 Actividad 3 QA Solutions 1-1,text,true,,6715,290,5,5,https://blazedemo.com/purchase.php,401,0,0
+1756943944388,334,3. Seleccionar Vuelo,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-2,,true,,6715,290,5,5,null,0,1123,0
+1756943945511,334,POST /purchase.php,200,OK,M7 Actividad 3 QA Solutions 1-2,text,true,,6715,290,5,5,https://blazedemo.com/purchase.php,330,0,0
+1756943943978,350,2. Buscar Vuelo,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-3,,true,,7381,246,5,5,null,0,1532,0
+1756943945508,350,POST /reserve.php,200,OK,M7 Actividad 3 QA Solutions 1-3,text,true,,7381,246,5,5,https://blazedemo.com/reserve.php,347,0,0
+1756943945174,255,2. Buscar Vuelo,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-4,,true,,7405,249,5,5,null,0,455,0
+1756943945627,255,POST /reserve.php,200,OK,M7 Actividad 3 QA Solutions 1-4,text,true,,7405,249,5,5,https://blazedemo.com/reserve.php,249,0,0
+1756943944935,474,1. Home,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-5,,true,,4757,116,6,6,null,0,844,155
+1756943945779,474,GET /,200,OK,M7 Actividad 3 QA Solutions 1-5,text,true,,4757,116,6,6,https://blazedemo.com/,473,0,155
+1756943945861,404,3. Seleccionar Vuelo,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-3,,true,,6715,293,6,6,null,0,422,0
+1756943946282,404,POST /purchase.php,200,OK,M7 Actividad 3 QA Solutions 1-3,text,true,,6715,293,6,6,https://blazedemo.com/purchase.php,400,0,0
+1756943945347,301,4. Completar Compra,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-1,,true,,5780,447,6,6,null,0,1279,0
+1756943946625,301,POST/confirmation.php,200,OK,M7 Actividad 3 QA Solutions 1-1,text,true,,5780,447,6,6,https://blazedemo.com/confirmation.php,298,0,0
+1756943945885,326,3. Seleccionar Vuelo,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-4,,true,,6715,296,6,6,null,0,1171,0
+1756943947056,326,POST /purchase.php,200,OK,M7 Actividad 3 QA Solutions 1-4,text,true,,6715,296,6,6,https://blazedemo.com/purchase.php,324,0,0
+1756943945845,252,4. Completar Compra,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-2,,true,,5780,430,6,6,null,0,1532,0
+1756943947376,252,POST/confirmation.php,200,OK,M7 Actividad 3 QA Solutions 1-2,text,true,,5780,430,6,6,https://blazedemo.com/confirmation.php,249,0,0
+1756943945935,631,1. Home,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-6,,true,,4757,116,6,6,null,0,1461,157
+1756943947396,631,GET /,200,OK,M7 Actividad 3 QA Solutions 1-6,text,true,,4757,116,6,6,https://blazedemo.com/,629,0,157
+1756943946687,310,4. Completar Compra,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-3,,true,,5780,441,6,6,null,0,1069,0
+1756943947755,310,POST/confirmation.php,200,OK,M7 Actividad 3 QA Solutions 1-3,text,true,,5780,441,6,6,https://blazedemo.com/confirmation.php,308,0,0
+1756943946935,510,1. Home,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-7,,true,,4757,116,5,5,null,0,1061,152
+1756943947996,510,GET /,200,OK,M7 Actividad 3 QA Solutions 1-7,text,true,,4757,116,5,5,https://blazedemo.com/,509,0,152
+1756943946254,1943,2. Buscar Vuelo,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-5,,true,,7349,242,5,5,null,0,658,0
+1756943946910,1943,POST /reserve.php,200,OK,M7 Actividad 3 QA Solutions 1-5,text,true,,7349,242,5,5,https://blazedemo.com/reserve.php,1938,0,0
+1756943947382,496,4. Completar Compra,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-4,,true,,5780,430,5,5,null,0,1035,0
+1756943948416,496,POST/confirmation.php,200,OK,M7 Actividad 3 QA Solutions 1-4,text,true,,5780,430,5,5,https://blazedemo.com/confirmation.php,492,0,0
+1756943947934,498,1. Home,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-8,,true,,4757,116,5,5,null,0,1397,156
+1756943949331,498,GET /,200,OK,M7 Actividad 3 QA Solutions 1-8,text,true,,4757,116,5,5,https://blazedemo.com/,497,0,156
+1756943948027,258,2. Buscar Vuelo,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-6,,true,,7341,241,5,5,null,0,1545,0
+1756943949571,258,POST /reserve.php,200,OK,M7 Actividad 3 QA Solutions 1-6,text,true,,7341,241,5,5,https://blazedemo.com/reserve.php,253,0,0
+1756943948934,478,1. Home,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-9,,true,,4757,116,6,6,null,0,731,154
+1756943949665,478,GET /,200,OK,M7 Actividad 3 QA Solutions 1-9,text,true,,4757,116,6,6,https://blazedemo.com/,477,0,154
+1756943948506,352,2. Buscar Vuelo,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-7,,true,,7373,245,6,6,null,0,1799,0
+1756943950304,352,POST /reserve.php,200,OK,M7 Actividad 3 QA Solutions 1-7,text,true,,7373,245,6,6,https://blazedemo.com/reserve.php,347,0,0
+1756943949830,346,3. Seleccionar Vuelo,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-6,,true,,6715,288,6,6,null,0,673,0
+1756943950502,346,POST /purchase.php,200,OK,M7 Actividad 3 QA Solutions 1-6,text,true,,6715,288,6,6,https://blazedemo.com/purchase.php,341,0,0
+1756943948855,546,3. Seleccionar Vuelo,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-5,,true,,6715,289,6,6,null,0,1489,0
+1756943950344,546,POST /purchase.php,200,OK,M7 Actividad 3 QA Solutions 1-5,text,true,,6715,289,6,6,https://blazedemo.com/purchase.php,542,0,0
+1756943949829,326,2. Buscar Vuelo,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-8,,true,,7317,238,6,6,null,0,793,0
+1756943950620,326,POST /reserve.php,200,OK,M7 Actividad 3 QA Solutions 1-8,text,true,,7317,238,6,6,https://blazedemo.com/reserve.php,320,0,0
+1756943950144,337,2. Buscar Vuelo,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-9,,true,,7349,242,6,6,null,0,1389,0
+1756943951532,337,POST /reserve.php,200,OK,M7 Actividad 3 QA Solutions 1-9,text,true,,7349,242,6,6,https://blazedemo.com/reserve.php,332,0,0
+1756943950658,372,3. Seleccionar Vuelo,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-7,,true,,6715,292,6,6,null,0,1194,0
+1756943951852,372,POST /purchase.php,200,OK,M7 Actividad 3 QA Solutions 1-7,text,true,,6715,292,6,6,https://blazedemo.com/purchase.php,369,0,0
+1756943950948,305,3. Seleccionar Vuelo,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-8,,true,,6715,285,6,6,null,0,1073,0
+1756943952021,305,POST /purchase.php,200,OK,M7 Actividad 3 QA Solutions 1-8,text,true,,6715,285,6,6,https://blazedemo.com/purchase.php,302,0,0
+1756943950849,316,4. Completar Compra,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-6,,true,,5780,455,6,6,null,0,1442,0
+1756943952291,316,POST/confirmation.php,200,OK,M7 Actividad 3 QA Solutions 1-6,text,true,,5780,455,6,6,https://blazedemo.com/confirmation.php,313,0,0
+1756943950890,727,4. Completar Compra,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-5,,true,,5780,424,5,5,null,0,1018,0
+1756943951908,727,POST/confirmation.php,200,OK,M7 Actividad 3 QA Solutions 1-5,text,true,,5780,424,5,5,https://blazedemo.com/confirmation.php,725,0,0
+1756943952224,363,4. Completar Compra,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-7,,true,,5780,415,4,4,null,0,710,0
+1756943952934,363,POST/confirmation.php,200,OK,M7 Actividad 3 QA Solutions 1-7,text,true,,5780,415,4,4,https://blazedemo.com/confirmation.php,359,0,0
+1756943951870,533,3. Seleccionar Vuelo,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-9,,true,,6715,289,3,3,null,0,971,0
+1756943952841,533,POST /purchase.php,200,OK,M7 Actividad 3 QA Solutions 1-9,text,true,,6715,289,3,3,https://blazedemo.com/purchase.php,529,0,0
+1756943949933,2561,1. Home,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-10,,true,,4757,116,3,3,null,0,1518,153
+1756943951451,2561,GET /,200,OK,M7 Actividad 3 QA Solutions 1-10,text,true,,4757,116,3,3,https://blazedemo.com/,2559,0,153
+1756943952327,331,4. Completar Compra,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-8,,true,,5780,478,3,3,null,0,1395,0
+1756943953722,331,POST/confirmation.php,200,OK,M7 Actividad 3 QA Solutions 1-8,text,true,,5780,478,3,3,https://blazedemo.com/confirmation.php,327,0,0
+1756943953374,407,4. Completar Compra,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-9,,true,,5780,456,2,2,null,0,1642,0
+1756943955016,407,POST/confirmation.php,200,OK,M7 Actividad 3 QA Solutions 1-9,text,true,,5780,456,2,2,https://blazedemo.com/confirmation.php,405,0,0
+1756943954013,344,2. Buscar Vuelo,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-10,,true,,7405,257,1,1,null,0,1166,0
+1756943955177,344,POST /reserve.php,200,OK,M7 Actividad 3 QA Solutions 1-10,text,true,,7405,257,1,1,https://blazedemo.com/reserve.php,339,0,0
+1756943955523,373,3. Seleccionar Vuelo,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-10,,true,,6715,304,1,1,null,0,1204,0
+1756943956727,373,POST /purchase.php,200,OK,M7 Actividad 3 QA Solutions 1-10,text,true,,6715,304,1,1,https://blazedemo.com/purchase.php,370,0,0
+1756943957100,279,4. Completar Compra,200,"Number of samples in transaction : 1, number of failing samples : 0",M7 Actividad 3 QA Solutions 1-10,,true,,5780,437,1,1,null,0,512,0
+1756943957612,279,POST/confirmation.php,200,OK,M7 Actividad 3 QA Solutions 1-10,text,true,,5780,437,1,1,https://blazedemo.com/confirmation.php,275,0,0
